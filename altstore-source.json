@@ -1,0 +1,17 @@
+{
+  "name": "FoodApp Personal Source",
+  "identifier": "com.adityaiyer.foodapp.source",
+  "apps": [
+    {
+      "name": "FoodApp",
+      "bundleIdentifier": "com.adityaiyer.FoodApp",
+      "developerName": "Aditya Iyer",
+      "subtitle": "Personal grocery, macro-fit, and price app",
+      "localizedDescription": "Personal grocery list synced with Reminders, macro-fit optimizer, Coles/Aldi/Woolworths price comparison, and OpenFoodFacts-based product scoring.",
+      "version": "1.0.0",
+      "versionDate": "2026-08-22T00:00:00Z",
+      "downloadURL": "https://raw.githubusercontent.com/Adit0396/foodapp-release/main/FoodApp.ipa",
+      "size": 173431
+    }
+  ]
+}
