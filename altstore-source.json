@@ -9,10 +9,10 @@
       "subtitle": "Personal grocery, macro-fit, and price app",
       "localizedDescription": "Personal grocery list synced with Reminders, macro-fit optimizer, Coles/Aldi/Woolworths price comparison, and OpenFoodFacts-based product scoring.",
       "iconURL": "https://raw.githubusercontent.com/Adit0396/foodapp-release/main/icon.png",
-      "version": "1.0.3",
-      "versionDate": "2026-08-22T13:42:00Z",
+      "version": "1.0.4",
+      "versionDate": "2026-08-22T15:48:00Z",
       "downloadURL": "https://raw.githubusercontent.com/Adit0396/foodapp-release/main/FoodApp.ipa",
-      "size": 235776
+      "size": 257068
     }
   ]
 }
